@@ -60,3 +60,56 @@ h1 { background: linear-gradient(110deg, #b98a3c, #ffe6a8 45%, #d4af67 70%, #fff
   #particles { display: none; }
   h1 { color: #e8c680; }
 }
+
+.grandma-card {
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 40px;
+    background: linear-gradient(135deg, #19243a, #0c1425);
+    border: 1px solid #d4af67;
+    border-radius: 25px;
+    box-shadow: 0 0 30px rgba(212, 175, 103, 0.2);
+    text-align: center;
+    animation: grandmaAppear 1.5s ease;
+}
+
+.grandma-card h2 {
+    color: #e8c680;
+    font-family: Georgia, serif;
+    font-size: 38px;
+    margin-bottom: 25px;
+}
+
+.grandma-text {
+    color: #ffffff;
+    font-family: Georgia, serif;
+    font-size: 23px;
+    font-style: italic;
+    line-height: 1.8;
+}
+
+@keyframes grandmaAppear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+    .grandma-card {
+        padding: 25px;
+    }
+
+    .grandma-card h2 {
+        font-size: 28px;
+    }
+
+    .grandma-text {
+        font-size: 18px;
+    }
+}
